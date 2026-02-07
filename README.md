@@ -13,7 +13,6 @@ This project is part of WeIntern – Week 1 (Core Java Fundamentals) for the rol
 - Concepts Used:
   - Object-Oriented Programming (OOP)
   - Classes & Objects
-  - Encapsulation
   - ArrayList Collection
   - Scanner for user input
 

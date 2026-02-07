@@ -84,15 +84,38 @@ public class StudentManagementApp {
 
         for (Student s : students) {
             if (s.getId() == id) {
-                System.out.print("Enter new Name: ");
-                s.setName(sc.nextLine());
-
-                System.out.print("Enter new Age: ");
-                s.setAge(sc.nextInt());
+                System.out.println();
+                System.out.println();
+                System.out.println("What You want to update");
+                System.out.println("1. Student Name");
+                System.out.println("2. Student Age");
+                System.out.println("3. Student Course");
+                System.out.println("4. All Details");
+                System.out.print("Enter your choice: ");
+                int u = sc.nextInt();
                 sc.nextLine();
 
-                System.out.print("Enter new Course: ");
-                s.setCourse(sc.nextLine());
+                if(u==1){
+                    System.out.print("Enter new Name: ");
+                    s.setName(sc.nextLine());
+                }
+                else if(u==2){
+                    System.out.print("Enter new Age: ");
+                    s.setAge(sc.nextInt());
+                    sc.nextLine();
+                }else if(u==3){
+                    System.out.print("Enter new Course: ");
+                    s.setCourse(sc.nextLine());
+                }else{
+                    System.out.print("Enter new Name: ");
+                    s.setName(sc.nextLine());
+                    System.out.print("Enter new Age: ");
+                    s.setAge(sc.nextInt());
+                    System.out.print("Enter new Course: ");
+                    s.setCourse(sc.nextLine());
+                }
+                
+                // sc.nextLine();
 
                 System.out.println("Student updated successfully!");
                 return;
